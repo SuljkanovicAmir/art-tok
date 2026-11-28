@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-27T11:45:45.314Z",
-    "mediaId": "17883410178490191",
-    "artKey": "met:38559",
-    "source": "met",
-    "mode": "reel",
-    "title": "The Bodhisattva Vajrapani",
-    "artist": "Unknown artist",
-    "wasSeasonal": true,
-    "captionLength": 120,
-    "cardSizeKB": 413,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": false,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-27T17:53:21.430Z",
     "mediaId": "18105872650694690",
     "artKey": "met:436579",
@@ -10681,6 +10660,28 @@
     "fallbackFrom": null,
     "captionLength": 263,
     "cardSizeKB": 97,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-11-28T15:59:09.630Z",
+    "mediaId": "17987600783902068",
+    "artKey": "harvard:31155",
+    "source": "harvard",
+    "mode": "post",
+    "title": "A Ledge on South Mountain, in the Catskills",
+    "artist": "Sanford Robinson Gifford",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 317,
+    "cardSizeKB": 420,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
