@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-27T17:53:21.430Z",
-    "mediaId": "18105872650694690",
-    "artKey": "met:436579",
-    "source": "met",
-    "mode": "post",
-    "title": "Broken Eggs",
-    "artist": "Jean-Baptiste Greuze",
-    "wasSeasonal": true,
-    "captionLength": 126,
-    "cardSizeKB": 327,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-03-27T20:41:53.096Z",
     "mediaId": "17969800778874521",
     "artKey": "artic:229360",
@@ -10682,6 +10661,28 @@
     "fallbackFrom": null,
     "captionLength": 317,
     "cardSizeKB": 420,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:41:26.550Z",
+    "mediaId": "18119503481153628",
+    "artKey": "harvard:226922",
+    "source": "harvard",
+    "mode": "post",
+    "title": "The Miraculous Translation of the Body of Saint Catherine of Alexandria to Sinai",
+    "artist": "Karl von Blaas",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 379,
+    "cardSizeKB": 174,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
