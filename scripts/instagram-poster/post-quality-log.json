@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-27T20:41:53.096Z",
-    "mediaId": "17969800778874521",
-    "artKey": "artic:229360",
-    "source": "artic",
-    "mode": "post",
-    "title": "Big Electric Chair",
-    "artist": "Andy Warhol\nAmerican, 1928-1987",
-    "wasSeasonal": true,
-    "captionLength": 163,
-    "cardSizeKB": 296,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-28T07:45:34.237Z",
     "mediaId": "18419993920121449",
     "artKey": "met:853449",
@@ -10683,6 +10662,28 @@
     "fallbackFrom": null,
     "captionLength": 379,
     "cardSizeKB": 174,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-11-29T16:02:42.925Z",
+    "mediaId": "18178826332457405",
+    "artKey": "harvard:232247",
+    "source": "harvard",
+    "mode": "post",
+    "title": "A Dark-Haired Woman",
+    "artist": "Edward D.E. Greene",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 140,
+    "cardSizeKB": 126,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
