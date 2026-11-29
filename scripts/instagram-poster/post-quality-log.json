@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-28T07:45:34.237Z",
-    "mediaId": "18419993920121449",
-    "artKey": "met:853449",
-    "source": "met",
-    "mode": "post",
-    "title": "Portrait of Sor Juana de Nuestra Señora de Guadalupe",
-    "artist": "Domingo Ortiz",
-    "wasSeasonal": true,
-    "captionLength": 160,
-    "cardSizeKB": 394,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-28T10:35:47.560Z",
     "mediaId": "18116544310657397",
     "artKey": "met:459086",
@@ -10684,6 +10663,28 @@
     "fallbackFrom": null,
     "captionLength": 140,
     "cardSizeKB": 126,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-11-29T22:31:50.187Z",
+    "mediaId": "17969156382214715",
+    "artKey": "harvard:227077",
+    "source": "harvard",
+    "mode": "carousel",
+    "title": "Landscape in the Environs of Gournay-en-Bray",
+    "artist": "Jean-Baptiste-Camille Corot",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 423,
+    "cardSizeKB": 0,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
