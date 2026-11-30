@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-28T10:35:47.560Z",
-    "mediaId": "18116544310657397",
-    "artKey": "met:459086",
-    "source": "met",
-    "mode": "post",
-    "title": "Leisure Time in an Elegant Setting",
-    "artist": "Pieter de Hooch",
-    "wasSeasonal": true,
-    "captionLength": 151,
-    "cardSizeKB": 328,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-03-28T14:34:34.057Z",
     "mediaId": "18316922704253751",
     "artKey": "artic:14572",
@@ -10685,6 +10664,28 @@
     "fallbackFrom": null,
     "captionLength": 423,
     "cardSizeKB": 0,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-11-30T19:59:45.413Z",
+    "mediaId": "17900047653417901",
+    "artKey": "harvard:230878",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Landscape with Two Figures",
+    "artist": "Denman Waldo Ross",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 288,
+    "cardSizeKB": 208,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
