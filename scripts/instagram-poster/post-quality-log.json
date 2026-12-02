@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-28T17:32:02.087Z",
-    "mediaId": "18069396581302266",
-    "artKey": "artic:25740",
-    "source": "artic",
-    "mode": "post",
-    "title": "Scenes from the Life of Saint John the Baptist",
-    "artist": "Bartolomeo di Giovanni (Italian, active c. 1465-1501)",
-    "wasSeasonal": true,
-    "captionLength": 203,
-    "cardSizeKB": 274,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-28T20:34:16.339Z",
     "mediaId": "18571295971004038",
     "artKey": "artic:229357",
@@ -10687,6 +10666,28 @@
     "fallbackFrom": null,
     "captionLength": 142,
     "cardSizeKB": 354,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-02T07:36:43.291Z",
+    "mediaId": "18118993682272223",
+    "artKey": "harvard:231583",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Head of a Girl; verso: Still Life",
+    "artist": "Robert Hatton Monks",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 189,
+    "cardSizeKB": 403,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
