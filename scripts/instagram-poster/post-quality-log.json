@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-28T20:34:16.339Z",
-    "mediaId": "18571295971004038",
-    "artKey": "artic:229357",
-    "source": "artic",
-    "mode": "post",
-    "title": "Little Race Riot",
-    "artist": "Andy Warhol\nAmerican, 1928–1987",
-    "wasSeasonal": true,
-    "captionLength": 179,
-    "cardSizeKB": 415,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-29T07:54:30.044Z",
     "mediaId": "18096992204287348",
     "artKey": "met:50897",
@@ -10688,6 +10667,28 @@
     "fallbackFrom": null,
     "captionLength": 189,
     "cardSizeKB": 403,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-03T12:20:27.487Z",
+    "mediaId": "18177654106401379",
+    "artKey": "harvard:226919",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Still Life with Fruit",
+    "artist": "Gustave Courbet",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 257,
+    "cardSizeKB": 235,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
