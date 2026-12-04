@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-29T07:54:30.044Z",
-    "mediaId": "18096992204287348",
-    "artKey": "met:50897",
-    "source": "met",
-    "mode": "post",
-    "title": "Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right)",
-    "artist": "An Gyeon",
-    "wasSeasonal": true,
-    "captionLength": 220,
-    "cardSizeKB": 300,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-29T10:37:15.879Z",
     "mediaId": "18097636481002129",
     "artKey": "met:436037",
@@ -10689,6 +10668,28 @@
     "fallbackFrom": null,
     "captionLength": 257,
     "cardSizeKB": 235,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-04T08:28:21.894Z",
+    "mediaId": "18123974734766857",
+    "artKey": "harvard:311062",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Charles Sumner (1811-1874)",
+    "artist": "Wellman Morrison, Charles Sumner",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 153,
+    "cardSizeKB": 102,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
