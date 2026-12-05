@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-29T20:36:44.526Z",
-    "mediaId": "18078549875112768",
-    "artKey": "artic:100250",
-    "source": "artic",
-    "mode": "post",
-    "title": "Interrogation II",
-    "artist": "Leon Golub\nAmerican, 1922–2004",
-    "wasSeasonal": true,
-    "captionLength": 553,
-    "cardSizeKB": 293,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-30T08:23:13.306Z",
     "mediaId": "18098470969989428",
     "artKey": "artic:65906",
@@ -10693,6 +10672,28 @@
     "fallbackFrom": null,
     "captionLength": 260,
     "cardSizeKB": 236,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T22:56:44.345Z",
+    "mediaId": "17966943933252246",
+    "artKey": "harvard:142213",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Elizabeth Cary Agassiz (1822-1907)",
+    "artist": "Sarah Wyman Whitman, Elizabeth Cary Agassiz",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 172,
+    "cardSizeKB": 118,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
