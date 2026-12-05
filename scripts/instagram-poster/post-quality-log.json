@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-29T14:36:32.417Z",
-    "mediaId": "18090235892180441",
-    "artKey": "artic:65916",
-    "source": "artic",
-    "mode": "post",
-    "title": "Movement",
-    "artist": "Marsden Hartley (American, 1877–1943)",
-    "wasSeasonal": true,
-    "captionLength": 546,
-    "cardSizeKB": 502,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-29T17:35:01.260Z",
     "mediaId": "18336420184171380",
     "artKey": "artic:16159",
@@ -10691,6 +10670,28 @@
     "fallbackFrom": null,
     "captionLength": 341,
     "cardSizeKB": 157,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T02:18:16.438Z",
+    "mediaId": "18171371905465184",
+    "artKey": "harvard:372824",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Continence of Scipio",
+    "artist": "Unidentified Artist",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 228,
+    "cardSizeKB": 201,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
