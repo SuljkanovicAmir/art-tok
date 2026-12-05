@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-29T17:35:01.260Z",
-    "mediaId": "18336420184171380",
-    "artKey": "artic:16159",
-    "source": "artic",
-    "mode": "reel",
-    "title": "Ecce Agnus Dei",
-    "artist": "Giovanni di Paolo (Italian, 1398–1482)",
-    "wasSeasonal": true,
-    "captionLength": 331,
-    "cardSizeKB": 584,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-29T20:36:44.526Z",
     "mediaId": "18078549875112768",
     "artKey": "artic:100250",
@@ -10692,6 +10671,28 @@
     "fallbackFrom": null,
     "captionLength": 228,
     "cardSizeKB": 201,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T16:08:33.437Z",
+    "mediaId": "18361026250169665",
+    "artKey": "harvard:230506",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Hilly Landscape with Path and Figure",
+    "artist": "Denman Waldo Ross",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 260,
+    "cardSizeKB": 236,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
