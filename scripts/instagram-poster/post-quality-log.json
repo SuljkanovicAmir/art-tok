@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-30T08:23:13.306Z",
-    "mediaId": "18098470969989428",
-    "artKey": "artic:65906",
-    "source": "artic",
-    "mode": "post",
-    "title": "A Reasonable Facsimile",
-    "artist": "Arthur Dove (American, 1880–1946)",
-    "wasSeasonal": true,
-    "captionLength": 560,
-    "cardSizeKB": 229,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-30T11:05:04.165Z",
     "mediaId": "17907952479374958",
     "artKey": "artic:111622",
@@ -10694,6 +10673,28 @@
     "fallbackFrom": null,
     "captionLength": 172,
     "cardSizeKB": 118,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-06T16:11:19.623Z",
+    "mediaId": "18021709583977779",
+    "artKey": "harvard:304616",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Henry Wadsworth Longfellow (1807-1882)",
+    "artist": "Ernest Wadsworth Longfellow, Henry Wadsworth Longfellow",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 191,
+    "cardSizeKB": 127,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
