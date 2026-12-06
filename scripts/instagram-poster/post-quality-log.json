@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-30T11:05:04.165Z",
-    "mediaId": "17907952479374958",
-    "artKey": "artic:111622",
-    "source": "artic",
-    "mode": "post",
-    "title": "The Crucifixion",
-    "artist": "Carlo Crivelli (Italian, about 1430–about 1495)",
-    "wasSeasonal": true,
-    "captionLength": 569,
-    "cardSizeKB": 483,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-30T15:06:02.615Z",
     "mediaId": "18097891516966382",
     "artKey": "harvard:228710",
@@ -10695,6 +10674,28 @@
     "fallbackFrom": null,
     "captionLength": 191,
     "cardSizeKB": 127,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-06T22:41:01.982Z",
+    "mediaId": "17956587945323168",
+    "artKey": "harvard:299832",
+    "source": "harvard",
+    "mode": "carousel",
+    "title": "Cotton Merchants in New Orleans",
+    "artist": "Hilaire-Germain-Edgar Degas",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 496,
+    "cardSizeKB": 0,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
