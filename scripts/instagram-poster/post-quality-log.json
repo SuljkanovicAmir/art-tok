@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-30T15:06:02.615Z",
-    "mediaId": "18097891516966382",
-    "artKey": "harvard:228710",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Portrait of an Actor",
-    "artist": "Unidentified Artist, Antoine-Jean Gros",
-    "wasSeasonal": true,
-    "captionLength": 155,
-    "cardSizeKB": 329,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-30T17:56:38.851Z",
     "mediaId": "18084727892356161",
     "artKey": "artic:88793",
@@ -10696,6 +10675,28 @@
     "fallbackFrom": null,
     "captionLength": 496,
     "cardSizeKB": 0,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-07T20:33:41.776Z",
+    "mediaId": "18065162318581373",
+    "artKey": "harvard:232243",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Castle and Boats",
+    "artist": "Unidentified Artist",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 150,
+    "cardSizeKB": 152,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
