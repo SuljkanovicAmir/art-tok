@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-30T17:56:38.851Z",
-    "mediaId": "18084727892356161",
-    "artKey": "artic:88793",
-    "source": "artic",
-    "mode": "post",
-    "title": "Retable and Frontal of the Life of Christ and the Virgin",
-    "artist": "Spanish",
-    "wasSeasonal": true,
-    "captionLength": 573,
-    "cardSizeKB": 384,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-30T20:49:16.724Z",
     "mediaId": "17960881680070522",
     "artKey": "artic:110760",
@@ -10697,6 +10676,28 @@
     "fallbackFrom": null,
     "captionLength": 150,
     "cardSizeKB": 152,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-08T19:22:20.363Z",
+    "mediaId": "18032241197698643",
+    "artKey": "harvard:332995",
+    "source": "harvard",
+    "mode": "reel",
+    "title": "Chippewa Mother and Child",
+    "artist": "Henry Inman",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 114,
+    "cardSizeKB": 323,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
