@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-30T20:49:16.724Z",
-    "mediaId": "17960881680070522",
-    "artKey": "artic:110760",
-    "source": "artic",
-    "mode": "post",
-    "title": "The Adventures of Ulysses",
-    "artist": "Apollonio di Giovanni (Italian, 1415/17-1465)",
-    "wasSeasonal": true,
-    "captionLength": 165,
-    "cardSizeKB": 304,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-31T08:10:17.764Z",
     "mediaId": "18103037827937580",
     "artKey": "artic:202218",
@@ -10698,6 +10677,28 @@
     "fallbackFrom": null,
     "captionLength": 114,
     "cardSizeKB": 323,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-09T04:34:42.063Z",
+    "mediaId": "18121696379109724",
+    "artKey": "harvard:333011",
+    "source": "harvard",
+    "mode": "post",
+    "title": "[Pe-a-jick], Chippewa",
+    "artist": "Henry Inman",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 135,
+    "cardSizeKB": 312,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
