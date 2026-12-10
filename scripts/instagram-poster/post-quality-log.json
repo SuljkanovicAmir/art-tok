@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-31T08:10:17.764Z",
-    "mediaId": "18103037827937580",
-    "artKey": "artic:202218",
-    "source": "artic",
-    "mode": "post",
-    "title": "Bather/Night",
-    "artist": "Carroll Dunham\nAmerican, born 1949",
-    "wasSeasonal": true,
-    "captionLength": 548,
-    "cardSizeKB": 340,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-31T10:55:43.891Z",
     "mediaId": "18309966808274763",
     "artKey": "met:436440",
@@ -10699,6 +10678,28 @@
     "fallbackFrom": null,
     "captionLength": 135,
     "cardSizeKB": 312,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-10T23:47:28.349Z",
+    "mediaId": "18086108789343634",
+    "artKey": "harvard:332987",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Fort Edmonton",
+    "artist": "Paul Kane, Unidentified Artist",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 141,
+    "cardSizeKB": 129,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
