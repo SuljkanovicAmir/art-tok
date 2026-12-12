@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-31T10:55:43.891Z",
-    "mediaId": "18309966808274763",
-    "artKey": "met:436440",
-    "source": "met",
-    "mode": "post",
-    "title": "Cottage Children (The Wood Gatherers)",
-    "artist": "Thomas Gainsborough",
-    "wasSeasonal": true,
-    "captionLength": 180,
-    "cardSizeKB": 311,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-03-31T15:05:48.044Z",
     "mediaId": "17963306976075150",
     "artKey": "harvard:311067",
@@ -10700,6 +10679,28 @@
     "fallbackFrom": null,
     "captionLength": 141,
     "cardSizeKB": 129,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-12T00:14:06.581Z",
+    "mediaId": "18122538950006194",
+    "artKey": "harvard:311705",
+    "source": "harvard",
+    "mode": "post",
+    "title": "The Piazzetta and S. Giorgio, Venice",
+    "artist": "Martin Mower",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 156,
+    "cardSizeKB": 120,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
