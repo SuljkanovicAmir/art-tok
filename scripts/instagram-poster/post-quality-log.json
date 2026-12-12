@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-03-31T15:05:48.044Z",
-    "mediaId": "17963306976075150",
-    "artKey": "harvard:311067",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Late Winter",
-    "artist": "Emile Walters",
-    "wasSeasonal": true,
-    "captionLength": 116,
-    "cardSizeKB": 388,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-03-31T17:58:12.479Z",
     "mediaId": "18164672014421479",
     "artKey": "artic:25743",
@@ -10701,6 +10680,28 @@
     "fallbackFrom": null,
     "captionLength": 156,
     "cardSizeKB": 120,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-12T22:56:45.241Z",
+    "mediaId": "18120522905276799",
+    "artKey": "harvard:311844",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Landscape with Pond",
+    "artist": "William Langson Lathrop",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 356,
+    "cardSizeKB": 197,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
