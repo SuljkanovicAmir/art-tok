@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-01T08:17:49.177Z",
-    "mediaId": "18038879744569897",
-    "artKey": "artic:82511",
-    "source": "artic",
-    "mode": "post",
-    "title": "Icon with the Virgin and Child",
-    "artist": "Cretan",
-    "wasSeasonal": true,
-    "captionLength": 131,
-    "cardSizeKB": 459,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-01T10:59:53.542Z",
     "mediaId": "18125856877605051",
     "artKey": "met:459027",
@@ -10704,6 +10683,28 @@
     "fallbackFrom": null,
     "captionLength": 272,
     "cardSizeKB": 275,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-16T02:50:22.312Z",
+    "mediaId": "17931852429428135",
+    "artKey": "harvard:226970",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Miss May Sarton (1912-1995)",
+    "artist": "Polly Thayer",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 134,
+    "cardSizeKB": 350,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
