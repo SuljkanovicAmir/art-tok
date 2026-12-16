@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-01T10:59:53.542Z",
-    "mediaId": "18125856877605051",
-    "artKey": "met:459027",
-    "source": "met",
-    "mode": "post",
-    "title": "Portrait of a Woman, Possibly a Nun of San Secondo; (verso) Scene in Grisaille",
-    "artist": "Jacometto (Jacometto Veneziano)",
-    "wasSeasonal": true,
-    "captionLength": 240,
-    "cardSizeKB": 330,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-04-01T15:07:46.399Z",
     "mediaId": "18098969740954157",
     "artKey": "harvard:230033",
@@ -10705,6 +10684,28 @@
     "fallbackFrom": null,
     "captionLength": 134,
     "cardSizeKB": 350,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-16T17:49:21.508Z",
+    "mediaId": "18099593108176168",
+    "artKey": "harvard:311141",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Grapes, Rome",
+    "artist": "George Henry Hall",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 167,
+    "cardSizeKB": 152,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
