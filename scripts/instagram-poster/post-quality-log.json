@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-02T14:13:05.180Z",
-    "mediaId": "17988714941952308",
-    "artKey": "artic:199002",
-    "source": "artic",
-    "mode": "reel",
-    "title": "In Memory of My Father",
-    "artist": "Sylvia Plimack Mangold\nAmerican, born 1938",
-    "wasSeasonal": true,
-    "captionLength": 344,
-    "cardSizeKB": 292,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-03T08:04:01.483Z",
     "mediaId": "18119448223624143",
     "artKey": "artic:497",
@@ -10709,6 +10688,28 @@
     "fallbackFrom": null,
     "captionLength": 210,
     "cardSizeKB": 147,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-17T23:22:52.063Z",
+    "mediaId": "18128629633938564",
+    "artKey": "harvard:227955",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Apotheosis of Louis-Adolphe Thiers",
+    "artist": "Jehan Georges Vibert",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 235,
+    "cardSizeKB": 289,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
