@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-01T15:07:46.399Z",
-    "mediaId": "18098969740954157",
-    "artKey": "harvard:230033",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Violet and Blue:  The Little Bathers, Pérosquérie",
-    "artist": "James Abbott McNeill Whistler",
-    "wasSeasonal": true,
-    "captionLength": 167,
-    "cardSizeKB": 293,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-01T17:53:57.384Z",
     "mediaId": "18005752715890718",
     "artKey": "artic:2923",
@@ -10706,6 +10685,28 @@
     "fallbackFrom": null,
     "captionLength": 167,
     "cardSizeKB": 152,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-17T01:18:50.044Z",
+    "mediaId": "18236045110329210",
+    "artKey": "harvard:229059",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Mardi Gras on the Boulevards",
+    "artist": "Camille Pissarro",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 321,
+    "cardSizeKB": 372,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
