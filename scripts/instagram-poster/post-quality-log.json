@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-02T08:48:19.432Z",
-    "mediaId": "18091880171335216",
-    "artKey": "artic:129884",
-    "source": "artic",
-    "mode": "post",
-    "title": "Starry Night and the Astronauts",
-    "artist": "Alma Thomas\nAmerican, 1891–1978",
-    "wasSeasonal": true,
-    "captionLength": 569,
-    "cardSizeKB": 547,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-02T14:13:05.180Z",
     "mediaId": "17988714941952308",
     "artKey": "artic:199002",
@@ -10708,6 +10687,28 @@
     "fallbackFrom": null,
     "captionLength": 175,
     "cardSizeKB": 405,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-17T18:56:34.130Z",
+    "mediaId": "17920952250561744",
+    "artKey": "harvard:305149",
+    "source": "harvard",
+    "mode": "post",
+    "title": "George Martin Lane (1823-1897)",
+    "artist": "James Carroll Beckwith, George Martin Lane",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 210,
+    "cardSizeKB": 147,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
