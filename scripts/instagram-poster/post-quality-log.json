@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-01T17:53:57.384Z",
-    "mediaId": "18005752715890718",
-    "artKey": "artic:2923",
-    "source": "artic",
-    "mode": "post",
-    "title": "Buildings",
-    "artist": "John Marin\nAmerican, 1870-1953",
-    "wasSeasonal": true,
-    "captionLength": 656,
-    "cardSizeKB": 374,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-02T08:48:19.432Z",
     "mediaId": "18091880171335216",
     "artKey": "artic:129884",
@@ -10707,6 +10686,28 @@
     "fallbackFrom": null,
     "captionLength": 321,
     "cardSizeKB": 372,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-17T14:01:04.435Z",
+    "mediaId": "18589346569075500",
+    "artKey": "harvard:333015",
+    "source": "harvard",
+    "mode": "reel",
+    "title": "[Kit-chee-waa-be-shas] (The Good Martin), Ojibwa Delegate",
+    "artist": "Henry Inman",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 175,
+    "cardSizeKB": 405,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
