@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-03T10:46:40.402Z",
-    "mediaId": "18042038330771375",
-    "artKey": "met:435728",
-    "source": "met",
-    "mode": "post",
-    "title": "The Last Communion of Saint Jerome",
-    "artist": "Botticelli (Alessandro di Mariano Filipepi)",
-    "wasSeasonal": true,
-    "captionLength": 232,
-    "cardSizeKB": 430,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-04-03T14:45:21.215Z",
     "mediaId": "18141709483494192",
     "artKey": "artic:137125",
@@ -10718,6 +10697,28 @@
       "hasDated": true,
       "hasMedium": true,
       "hasDescription": true,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-18T18:40:31.284Z",
+    "mediaId": "17923213695470643",
+    "artKey": "harvard:310946",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Calvin Ellis (1826-1883)",
+    "artist": "Frederic Porter Vinton, Calvin Ellis",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 192,
+    "cardSizeKB": 72,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
       "hasCulture": true
     }
   }
