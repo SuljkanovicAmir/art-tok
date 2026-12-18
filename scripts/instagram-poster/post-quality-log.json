@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-03T08:04:01.483Z",
-    "mediaId": "18119448223624143",
-    "artKey": "artic:497",
-    "source": "artic",
-    "mode": "post",
-    "title": "A Mother Feeding her Child (The Happy Mother)",
-    "artist": "Willem van Mieris (Dutch, 1662–1747)",
-    "wasSeasonal": true,
-    "captionLength": 623,
-    "cardSizeKB": 313,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-03T10:46:40.402Z",
     "mediaId": "18042038330771375",
     "artKey": "met:435728",
@@ -10717,6 +10696,28 @@
       "hasDated": true,
       "hasMedium": true,
       "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-18T13:41:06.599Z",
+    "mediaId": "17919480327657826",
+    "artKey": "harvard:304962",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Martin Brimmer (1829-1896)",
+    "artist": "Sarah Wyman Whitman, Martin Brimmer",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 297,
+    "cardSizeKB": 141,
+    "metadataScore": 100,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": true,
       "hasCulture": true
     }
   }
