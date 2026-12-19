@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-04T10:37:24.149Z",
-    "mediaId": "18010253945893990",
-    "artKey": "met:760942",
-    "source": "met",
-    "mode": "post",
-    "title": "The Yellow Room",
-    "artist": "James McNeill Whistler",
-    "wasSeasonal": true,
-    "captionLength": 162,
-    "cardSizeKB": 317,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-04T14:36:18.468Z",
     "mediaId": "18132534328533222",
     "artKey": "artic:16241",
@@ -10715,6 +10694,28 @@
     "fallbackFrom": null,
     "captionLength": 267,
     "cardSizeKB": 184,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-19T22:50:35.471Z",
+    "mediaId": "18141471244640582",
+    "artKey": "harvard:230939",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Mountain Landscape",
+    "artist": "Joseph Lindon Smith",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 322,
+    "cardSizeKB": 266,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
