@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-03T20:39:49.069Z",
-    "mediaId": "18095720186470120",
-    "artKey": "artic:229406",
-    "source": "artic",
-    "mode": "post",
-    "title": "Liz #3 [Early Colored Liz]",
-    "artist": "Andy Warhol\nAmerican, 1928–1987",
-    "wasSeasonal": true,
-    "captionLength": 577,
-    "cardSizeKB": 246,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-04T09:56:20.623Z",
     "mediaId": "18288338128304750",
     "artKey": "harvard:229278",
@@ -10713,6 +10692,28 @@
     "fallbackFrom": null,
     "captionLength": 165,
     "cardSizeKB": 294,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-19T12:59:01.370Z",
+    "mediaId": "18028566311945069",
+    "artKey": "harvard:333006",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Anishinaabe delegate to the First Treaty of Prairie du Chien; believed [Weesh-Cub (The Sweet)] of the Chippewa",
+    "artist": "Henry Inman",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 224,
+    "cardSizeKB": 298,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
