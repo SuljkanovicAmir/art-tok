@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-04T14:36:18.468Z",
-    "mediaId": "18132534328533222",
-    "artKey": "artic:16241",
-    "source": "artic",
-    "mode": "post",
-    "title": "Diptych of the Virgin and Child Enthroned and the Crucifixion",
-    "artist": "Eastern Mediterranean or Italian",
-    "wasSeasonal": true,
-    "captionLength": 602,
-    "cardSizeKB": 477,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-04T17:33:49.273Z",
     "mediaId": "18244760788307188",
     "artKey": "artic:16212",
@@ -10716,6 +10695,28 @@
     "fallbackFrom": null,
     "captionLength": 322,
     "cardSizeKB": 266,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-20T13:04:38.786Z",
+    "mediaId": "18164492953460633",
+    "artKey": "harvard:304957",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Josiah Quincy, Jr. (1802-1882)",
+    "artist": "Gilbert Stuart",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 346,
+    "cardSizeKB": 86,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
