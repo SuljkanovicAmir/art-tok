@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-04T20:35:43.182Z",
-    "mediaId": "18091054849946163",
-    "artKey": "artic:80530",
-    "source": "artic",
-    "mode": "post",
-    "title": "Virgin and Child with an Angel",
-    "artist": "Sandro Botticelli (Italian, 1444/45–1510)",
-    "wasSeasonal": true,
-    "captionLength": 578,
-    "cardSizeKB": 376,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-05T07:56:16.203Z",
     "mediaId": "17884894077373848",
     "artKey": "met:371418",
@@ -10718,6 +10697,28 @@
     "fallbackFrom": null,
     "captionLength": 124,
     "cardSizeKB": 553,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-20T19:50:53.782Z",
+    "mediaId": "18126524401958381",
+    "artKey": "harvard:304565",
+    "source": "harvard",
+    "mode": "carousel",
+    "title": "Charles Sumner (1811-1874)",
+    "artist": "William Henry Furness, Jr., Charles Sumner",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 450,
+    "cardSizeKB": 0,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
