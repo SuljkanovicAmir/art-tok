@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-05T07:56:16.203Z",
-    "mediaId": "17884894077373848",
-    "artKey": "met:371418",
-    "source": "met",
-    "mode": "post",
-    "title": "The Lictors Bringing Brutus the Bodies of his Sons",
-    "artist": "Jacques Louis David",
-    "wasSeasonal": true,
-    "captionLength": 253,
-    "cardSizeKB": 382,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-04-05T10:37:24.969Z",
     "mediaId": "17959521942074908",
     "artKey": "met:37886",
@@ -10719,6 +10698,28 @@
     "fallbackFrom": null,
     "captionLength": 450,
     "cardSizeKB": 0,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-20T23:08:48.555Z",
+    "mediaId": "18026904302951977",
+    "artKey": "harvard:231249",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Small Houses in Pontoise",
+    "artist": "Paul Cézanne",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 415,
+    "cardSizeKB": 308,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
