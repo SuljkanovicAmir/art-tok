@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-05T14:37:09.872Z",
-    "mediaId": "18099591454799274",
-    "artKey": "artic:218612",
-    "source": "artic",
-    "mode": "post",
-    "title": "Khee II",
-    "artist": "Jack Whitten\nAmerican, 1939-2018",
-    "wasSeasonal": true,
-    "captionLength": 543,
-    "cardSizeKB": 442,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-05T17:36:59.424Z",
     "mediaId": "18096992081280018",
     "artKey": "artic:184212",
@@ -10721,6 +10700,28 @@
     "fallbackFrom": null,
     "captionLength": 120,
     "cardSizeKB": 278,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-21T23:28:54.058Z",
+    "mediaId": "18355784902264670",
+    "artKey": "harvard:219602",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Two Singers",
+    "artist": "Honoré-Victorin Daumier",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 138,
+    "cardSizeKB": 205,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
