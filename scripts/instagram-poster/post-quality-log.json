@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-06T17:49:24.861Z",
-    "mediaId": "18091498940140430",
-    "artKey": "artic:22527",
-    "source": "artic",
-    "mode": "post",
-    "title": "Crucifix",
-    "artist": "Master of the Bigallo Crucifix (Italian, active mid-13th century)",
-    "wasSeasonal": true,
-    "captionLength": 575,
-    "cardSizeKB": 269,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-06T20:40:25.209Z",
     "mediaId": "18097193555083306",
     "artKey": "artic:229351",
@@ -10727,6 +10706,28 @@
     "fallbackFrom": null,
     "captionLength": 238,
     "cardSizeKB": 340,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-24T21:52:17.992Z",
+    "mediaId": "18142255237646277",
+    "artKey": "harvard:364543",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Rooster in Transit",
+    "artist": "Alexander Pope",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 340,
+    "cardSizeKB": 272,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
