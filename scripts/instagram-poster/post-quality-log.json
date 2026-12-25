@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-06T20:40:25.209Z",
-    "mediaId": "18097193555083306",
-    "artKey": "artic:229351",
-    "source": "artic",
-    "mode": "post",
-    "title": "Target",
-    "artist": "Jasper Johns\nAmerican, born 1930",
-    "wasSeasonal": true,
-    "captionLength": 558,
-    "cardSizeKB": 404,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-07T08:14:56.509Z",
     "mediaId": "18089070860184309",
     "artKey": "artic:16246",
@@ -10728,6 +10707,28 @@
     "fallbackFrom": null,
     "captionLength": 340,
     "cardSizeKB": 272,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-25T14:34:17.419Z",
+    "mediaId": "18368164219218437",
+    "artKey": "harvard:230667",
+    "source": "harvard",
+    "mode": "reel",
+    "title": "Old Man with a White Turban",
+    "artist": "John Singer Sargent",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 116,
+    "cardSizeKB": 426,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
