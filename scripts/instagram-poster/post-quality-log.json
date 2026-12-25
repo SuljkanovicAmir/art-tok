@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-07T08:14:56.509Z",
-    "mediaId": "18089070860184309",
-    "artKey": "artic:16246",
-    "source": "artic",
-    "mode": "post",
-    "title": "The Continence of Scipio",
-    "artist": "Workshop of Apollonio di Giovanni (Italian, 1415/17–1465)\nMarco del Buono Giamberti (Italian, 1403–1489)",
-    "wasSeasonal": true,
-    "captionLength": 223,
-    "cardSizeKB": 276,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-07T10:58:49.870Z",
     "mediaId": "18097204114838667",
     "artKey": "met:438417",
@@ -10729,6 +10708,28 @@
     "fallbackFrom": null,
     "captionLength": 116,
     "cardSizeKB": 426,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-25T21:51:21.487Z",
+    "mediaId": "18126590234060026",
+    "artKey": "harvard:311698",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Full Moon",
+    "artist": "Stanley Wingate Woodward",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 180,
+    "cardSizeKB": 294,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
