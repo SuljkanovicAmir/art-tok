@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-07T15:11:01.578Z",
-    "mediaId": "17868840393600720",
-    "artKey": "harvard:230917",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Landscape with Two Trees",
-    "artist": "Denman Waldo Ross",
-    "wasSeasonal": true,
-    "captionLength": 130,
-    "cardSizeKB": 363,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-07T18:00:29.625Z",
     "mediaId": "18039109481787500",
     "artKey": "artic:16347",
@@ -10731,6 +10710,28 @@
     "fallbackFrom": null,
     "captionLength": 166,
     "cardSizeKB": 163,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-26T18:45:27.771Z",
+    "mediaId": "18134017972892638",
+    "artKey": "harvard:311203",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Landscape with Cabin",
+    "artist": "Denman Waldo Ross",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 257,
+    "cardSizeKB": 245,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
