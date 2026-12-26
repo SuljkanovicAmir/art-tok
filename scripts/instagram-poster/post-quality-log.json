@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-07T10:58:49.870Z",
-    "mediaId": "18097204114838667",
-    "artKey": "met:438417",
-    "source": "met",
-    "mode": "post",
-    "title": "Two Men Contemplating the Moon",
-    "artist": "Caspar David Friedrich",
-    "wasSeasonal": true,
-    "captionLength": 154,
-    "cardSizeKB": 319,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-04-07T15:11:01.578Z",
     "mediaId": "17868840393600720",
     "artKey": "harvard:230917",
@@ -10730,6 +10709,28 @@
     "fallbackFrom": null,
     "captionLength": 180,
     "cardSizeKB": 294,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-26T13:59:22.186Z",
+    "mediaId": "18052831943896145",
+    "artKey": "harvard:231448",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Stormy Landscape with Cattle",
+    "artist": "Unidentified Artist, John Frederick Kensett",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 166,
+    "cardSizeKB": 163,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
