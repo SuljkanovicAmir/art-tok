@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-07T18:00:29.625Z",
-    "mediaId": "18039109481787500",
-    "artKey": "artic:16347",
-    "source": "artic",
-    "mode": "reel",
-    "title": "An Elegant Company",
-    "artist": "Pieter Codde (Dutch, 1599-1678)",
-    "wasSeasonal": true,
-    "captionLength": 367,
-    "cardSizeKB": 331,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-07T20:51:25.316Z",
     "mediaId": "18102888757737748",
     "artKey": "artic:10943",
@@ -10732,6 +10711,28 @@
     "fallbackFrom": null,
     "captionLength": 257,
     "cardSizeKB": 245,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-26T23:25:56.838Z",
+    "mediaId": "18132542105515711",
+    "artKey": "harvard:231369",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Still Life with Grapes and Pomegranates",
+    "artist": "Kanji Nakamura",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 208,
+    "cardSizeKB": 260,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
