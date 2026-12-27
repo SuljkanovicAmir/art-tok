@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-07T20:51:25.316Z",
-    "mediaId": "18102888757737748",
-    "artKey": "artic:10943",
-    "source": "artic",
-    "mode": "post",
-    "title": "Yacht Race",
-    "artist": "Maurice Prendergast\nAmerican, 1858-1924",
-    "wasSeasonal": true,
-    "captionLength": 177,
-    "cardSizeKB": 350,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-08T08:14:40.680Z",
     "mediaId": "17848924107677570",
     "artKey": "artic:76816",
@@ -10740,6 +10719,28 @@
       "hasDated": true,
       "hasMedium": true,
       "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-27T14:16:11.508Z",
+    "mediaId": "17920601136517739",
+    "artKey": "harvard:54447",
+    "source": "harvard",
+    "mode": "post",
+    "title": "John Warren (1753-1815), after Rembrandt Peale",
+    "artist": "Unidentified Artist, John Warren, Leslie P. Thompson",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 346,
+    "cardSizeKB": 45,
+    "metadataScore": 100,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": true,
       "hasCulture": true
     }
   }
