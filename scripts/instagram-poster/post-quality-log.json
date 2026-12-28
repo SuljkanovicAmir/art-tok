@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-08T10:59:35.405Z",
-    "mediaId": "17956874520116802",
-    "artKey": "met:437658",
-    "source": "met",
-    "mode": "post",
-    "title": "Study for \"A Sunday on La Grande Jatte\"",
-    "artist": "Georges Seurat",
-    "wasSeasonal": true,
-    "captionLength": 148,
-    "cardSizeKB": 404,
-    "metadataScore": 71,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": false
-    }
-  },
-  {
     "timestamp": "2026-04-08T15:13:32.384Z",
     "mediaId": "18576167437061434",
     "artKey": "harvard:299948",
@@ -10735,6 +10714,28 @@
     "fallbackFrom": null,
     "captionLength": 439,
     "cardSizeKB": 0,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-28T17:32:10.917Z",
+    "mediaId": "18128100703938588",
+    "artKey": "harvard:299993",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Mother and Child",
+    "artist": "Pablo Ruiz Picasso",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 264,
+    "cardSizeKB": 430,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
