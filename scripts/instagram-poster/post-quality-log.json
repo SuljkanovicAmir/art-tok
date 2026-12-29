@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-08T20:58:17.521Z",
-    "mediaId": "18189174820368340",
-    "artKey": "artic:204041",
-    "source": "artic",
-    "mode": "post",
-    "title": "Extemporaneous",
-    "artist": "Helen Torr (American, 1886–1967)",
-    "wasSeasonal": true,
-    "captionLength": 572,
-    "cardSizeKB": 333,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-09T08:22:09.827Z",
     "mediaId": "18020223533656291",
     "artKey": "artic:230609",
@@ -10738,6 +10717,28 @@
     "fallbackFrom": null,
     "captionLength": 177,
     "cardSizeKB": 157,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-29T22:35:51.656Z",
+    "mediaId": "18453503395133394",
+    "artKey": "harvard:231906",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Runaways",
+    "artist": "Johannes Adam Simon Oertel",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 220,
+    "cardSizeKB": 199,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
