@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-08T18:08:45.881Z",
-    "mediaId": "18160385266377629",
-    "artKey": "harvard:230972",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Landscape with Mountain",
-    "artist": "Denman Waldo Ross",
-    "wasSeasonal": true,
-    "captionLength": 142,
-    "cardSizeKB": 374,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-08T20:58:17.521Z",
     "mediaId": "18189174820368340",
     "artKey": "artic:204041",
@@ -10737,6 +10716,28 @@
     "fallbackFrom": null,
     "captionLength": 227,
     "cardSizeKB": 206,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-29T15:39:23.200Z",
+    "mediaId": "18146196868621381",
+    "artKey": "harvard:232265",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Ducks and Chickens",
+    "artist": "Philibert-Léon Couturier",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 177,
+    "cardSizeKB": 157,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
