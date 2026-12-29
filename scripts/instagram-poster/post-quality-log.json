@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-08T15:13:32.384Z",
-    "mediaId": "18576167437061434",
-    "artKey": "harvard:299948",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Charles William Eliot (1834-1926)",
-    "artist": "William Page, Charles William Eliot",
-    "wasSeasonal": true,
-    "captionLength": 157,
-    "cardSizeKB": 299,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-08T18:08:45.881Z",
     "mediaId": "18160385266377629",
     "artKey": "harvard:230972",
@@ -10736,6 +10715,28 @@
     "fallbackFrom": null,
     "captionLength": 264,
     "cardSizeKB": 430,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-29T02:58:34.364Z",
+    "mediaId": "18097434443226903",
+    "artKey": "harvard:311767",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Portrait of a Man",
+    "artist": "John Hoppner",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 227,
+    "cardSizeKB": 206,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
