@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-09T08:22:09.827Z",
-    "mediaId": "18020223533656291",
-    "artKey": "artic:230609",
-    "source": "artic",
-    "mode": "post",
-    "title": "Pat Hearn",
-    "artist": "Andy Warhol\nAmerican, 1928–1987",
-    "wasSeasonal": true,
-    "captionLength": 151,
-    "cardSizeKB": 239,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-09T11:01:41.504Z",
     "mediaId": "18081064844635074",
     "artKey": "artic:61608",
@@ -10739,6 +10718,28 @@
     "fallbackFrom": null,
     "captionLength": 220,
     "cardSizeKB": 199,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-30T14:55:23.754Z",
+    "mediaId": "18068243414644745",
+    "artKey": "harvard:310996",
+    "source": "harvard",
+    "mode": "reel",
+    "title": "Port Scene, St. Ives, Cornwall",
+    "artist": "Richard Hayley Lever",
+    "wasSeasonal": true,
+    "fallbackFrom": null,
+    "captionLength": 133,
+    "cardSizeKB": 452,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
