@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-09T11:01:41.504Z",
-    "mediaId": "18081064844635074",
-    "artKey": "artic:61608",
-    "source": "artic",
-    "mode": "post",
-    "title": "Sunset",
-    "artist": "Paul Klee\nGerman, born Switzerland, 1879–1940",
-    "wasSeasonal": true,
-    "captionLength": 549,
-    "cardSizeKB": 351,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-09T15:24:08.315Z",
     "mediaId": "18578880214047526",
     "artKey": "harvard:230611",
@@ -10740,6 +10719,28 @@
     "fallbackFrom": null,
     "captionLength": 133,
     "cardSizeKB": 452,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-30T22:41:07.767Z",
+    "mediaId": "18347662396276608",
+    "artKey": "harvard:312265",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Romantic Landscape with Castle",
+    "artist": "Unidentified Artist",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 152,
+    "cardSizeKB": 188,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
