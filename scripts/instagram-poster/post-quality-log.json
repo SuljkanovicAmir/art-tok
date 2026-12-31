@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-09T15:24:08.315Z",
-    "mediaId": "18578880214047526",
-    "artKey": "harvard:230611",
-    "source": "harvard",
-    "mode": "post",
-    "title": "Louise Nathurst",
-    "artist": "Denman Waldo Ross",
-    "wasSeasonal": true,
-    "captionLength": 175,
-    "cardSizeKB": 272,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-09T18:01:29.256Z",
     "mediaId": "18189358204370869",
     "artKey": "harvard:228719",
@@ -10741,6 +10720,28 @@
     "fallbackFrom": null,
     "captionLength": 152,
     "cardSizeKB": 188,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2026-12-31T15:06:14.904Z",
+    "mediaId": "18225787096352935",
+    "artKey": "harvard:230055",
+    "source": "harvard",
+    "mode": "post",
+    "title": "A Brook at Le puits noir, near Ornans",
+    "artist": "Gustave Courbet",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 269,
+    "cardSizeKB": 234,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
