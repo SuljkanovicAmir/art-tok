@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-10T08:22:40.962Z",
-    "mediaId": "17887857396354780",
-    "artKey": "artic:14692",
-    "source": "artic",
-    "mode": "post",
-    "title": "Flower Study #1",
-    "artist": "Charles Demuth\nAmerican, 1883-1935",
-    "wasSeasonal": true,
-    "captionLength": 170,
-    "cardSizeKB": 443,
-    "metadataScore": 86,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": false,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-10T11:24:22.565Z",
     "mediaId": "17897037036427918",
     "artKey": "artic:184095",
@@ -10744,6 +10723,28 @@
     "fallbackFrom": null,
     "captionLength": 237,
     "cardSizeKB": 454,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2027-01-01T22:34:21.572Z",
+    "mediaId": "18463034509123928",
+    "artKey": "harvard:229538",
+    "source": "harvard",
+    "mode": "post",
+    "title": "View of Canal with Gondola",
+    "artist": "Denman Waldo Ross",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 298,
+    "cardSizeKB": 314,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
