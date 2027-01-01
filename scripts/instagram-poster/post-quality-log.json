@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-09T20:54:53.238Z",
-    "mediaId": "17914063428162215",
-    "artKey": "artic:102234",
-    "source": "artic",
-    "mode": "post",
-    "title": "American Collectors (Fred and Marcia Weisman)",
-    "artist": "David Hockney\nEnglish, born 1937",
-    "wasSeasonal": true,
-    "captionLength": 584,
-    "cardSizeKB": 328,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-10T08:22:40.962Z",
     "mediaId": "17887857396354780",
     "artKey": "artic:14692",
@@ -10743,6 +10722,28 @@
     "fallbackFrom": null,
     "captionLength": 407,
     "cardSizeKB": 148,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2027-01-01T15:38:40.064Z",
+    "mediaId": "18668588680036659",
+    "artKey": "harvard:230725",
+    "source": "harvard",
+    "mode": "post",
+    "title": "West Indian Girl",
+    "artist": "Childe Hassam",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 237,
+    "cardSizeKB": 454,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
