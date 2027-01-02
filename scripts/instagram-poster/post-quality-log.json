@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-04-10T11:24:22.565Z",
-    "mediaId": "17897037036427918",
-    "artKey": "artic:184095",
-    "source": "artic",
-    "mode": "post",
-    "title": "Near the Lagoon",
-    "artist": "Jasper Johns\nAmerican, born 1930",
-    "wasSeasonal": true,
-    "captionLength": 580,
-    "cardSizeKB": 352,
-    "metadataScore": 100,
-    "metadata": {
-      "hasTitle": true,
-      "hasArtist": true,
-      "hasDated": true,
-      "hasMedium": true,
-      "hasDescription": true,
-      "hasCulture": true
-    }
-  },
-  {
     "timestamp": "2026-04-10T14:51:02.991Z",
     "mediaId": "18104497663927667",
     "artKey": "artic:16156",
@@ -10745,6 +10724,28 @@
     "fallbackFrom": null,
     "captionLength": 298,
     "cardSizeKB": 314,
+    "metadataScore": 86,
+    "metadata": {
+      "hasTitle": true,
+      "hasArtist": true,
+      "hasDated": true,
+      "hasMedium": true,
+      "hasDescription": false,
+      "hasCulture": true
+    }
+  },
+  {
+    "timestamp": "2027-01-02T14:17:18.562Z",
+    "mediaId": "17975264427212052",
+    "artKey": "harvard:230905",
+    "source": "harvard",
+    "mode": "post",
+    "title": "Street Scene with Building",
+    "artist": "Denman Waldo Ross",
+    "wasSeasonal": false,
+    "fallbackFrom": null,
+    "captionLength": 285,
+    "cardSizeKB": 209,
     "metadataScore": 86,
     "metadata": {
       "hasTitle": true,
